@@ -1,0 +1,2 @@
+* Results in examples repo are out of date for eta-omega maps because an extra field (`plane_data_excl`) was added to the npz file at some point. 
+* To load eta-omega maps, select menu item `Run/HEDM/Indexing`; this brings up the `Load/Generate Eta Omega Maps` window. Change the `Method` selector to `Load` from `Generate`. Then use the `Select File` dialog to load the desired file.
